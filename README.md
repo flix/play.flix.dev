@@ -11,6 +11,6 @@ npm run dev
 
 | Command           | Description                               |
 | ----------------- | ----------------------------------------- |
-| `npm run dev`     | Start the development server on port 3000 |
-| `npm run build`   | Build for production (output in `build/`) |
+| `npm run dev`     | Start the development server on port 5173 |
+| `npm run build`   | Build for production (output in `dist/`)  |
 | `npm run preview` | Preview the production build locally      |
